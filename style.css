@@ -1,17 +1,28 @@
 
+/* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #15171d;
-    color: #ffffff;
+html {
+    scroll-behavior: smooth;
 }
 
-/* Cabeçalho */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #15171d;
+    background-image: url("https://i.ibb.co/vxSKmJ2V/kakashi-fundo-2.png");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
 header {
     background: rgba(15, 17, 23, 0.92);
     color: #ffffff;
@@ -26,7 +37,7 @@ header {
 header h2 {
     color: #ffffff;
     font-size: 20px;
-    text-shadow: 2px 2px 5px #000;
+    text-shadow: 2px 2px 5px #000000;
 }
 
 #menuBtn {
@@ -38,6 +49,7 @@ header h2 {
     cursor: pointer;
 }
 
+/* MENU */
 nav {
     display: flex;
     gap: 18px;
@@ -46,24 +58,27 @@ nav {
 nav a {
     color: #ffffff;
     text-decoration: none;
+    transition: color 0.3s;
 }
 
-/* Fundo e conteúdo */
+nav a:hover {
+    color: #91b9ed;
+}
+
+/* CONTEÚDO PRINCIPAL */
 main {
     max-width: 1100px;
     margin: 50px auto;
     padding: 20px;
 }
 
+/* SEÇÕES */
 .pagina {
     display: none;
     min-height: 550px;
     padding: 60px 25px;
     text-align: center;
-
-    /* Fundo escuro transparente */
-    background: rgba(10, 12, 18, 0.38);
-
+    background: rgba(10, 12, 18, 0.65);
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 15px;
     backdrop-filter: blur(3px);
@@ -77,7 +92,7 @@ body:not(:has(.pagina:target)) #inicio {
     display: block;
 }
 
-/* Foto */
+/* FOTO */
 .foto {
     width: 120px;
     height: 120px;
@@ -87,7 +102,7 @@ body:not(:has(.pagina:target)) #inicio {
     box-shadow: 0 0 15px rgba(255, 255, 255, 0.45);
 }
 
-/* Nome e textos */
+/* TÍTULOS E TEXTOS */
 h1 {
     color: #ffffff;
     margin: 20px 0 12px;
@@ -103,7 +118,7 @@ p {
     text-shadow: 1px 2px 4px #000000;
 }
 
-/* Botões da página inicial */
+/* BOTÕES DA PÁGINA INICIAL */
 .botoes {
     width: min(100%, 500px);
     margin: 35px auto;
@@ -116,10 +131,8 @@ p {
     padding: 16px;
     border: 1px solid rgba(255, 255, 255, 0.8);
     border-radius: 9px;
-
     background: rgba(225, 230, 240, 0.78);
     color: #11151d;
-
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
@@ -130,22 +143,27 @@ p {
     transform: translateY(-2px);
 }
 
-
-/* Projetos */
+/* PROJETOS */
 .projetos {
-    max-width: 750px;
-    margin: 25px auto;
+    max-width: 850px;
+    margin: 30px auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-    text-align: left;
+    gap: 22px;
+    text-align: center;
 }
 
 .card {
-    padding: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    border-radius: 10px;
-    background: rgba(20, 23, 32, 0.8);
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 12px;
+    background: rgba(20, 23, 32, 0.85);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #829fc5;
 }
 
 .imagem-projeto {
@@ -153,18 +171,19 @@ p {
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 6px;
+    border-radius: 7px;
     background: linear-gradient(135deg, #273449, #657b99);
     color: #ffffff;
+    font-weight: bold;
 }
 
 .card h3 {
     color: #ffffff;
-    margin: 12px 0;
+    margin: 15px 0 10px;
 }
 
 .card p {
-    margin-bottom: 12px;
+    margin-bottom: 15px;
 }
 
 .card a,
@@ -172,7 +191,24 @@ p {
     color: #ffffff;
 }
 
-/* Rodapé */
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.card a:hover {
+    color: #91b9ed;
+    text-decoration: underline;
+}
+
+.voltar {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* RODAPÉ */
 footer {
     text-align: center;
     padding: 25px;
@@ -180,8 +216,9 @@ footer {
     background: rgba(15, 17, 23, 0.9);
 }
 
-/* Celular */
+/* CELULAR */
 @media (max-width: 650px) {
+
     header {
         justify-content: flex-start;
     }
@@ -218,15 +255,8 @@ footer {
     .projetos {
         grid-template-columns: 1fr;
     }
-}
 
-/* Fundo personalizado */
-body {
-    background-image: url("https://i.ibb.co/vxSKmJ2V/kakashi-fundo-2.png");
-    background-size: cover;
-    background-position: center top;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+    body {
+        background-attachment: scroll;
+    }
 }
-
-  }
