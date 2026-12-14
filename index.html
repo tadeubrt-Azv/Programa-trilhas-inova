@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,10 +7,14 @@
     <title>Meu Portfólio - Front-end</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
-        <button id="menuBtn" aria-label="Abrir menu">☰</button>
+        <button id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
         <h2>Portfólio / Front-end</h2>
 
         <nav id="menu">
@@ -21,10 +26,17 @@
     </header>
 
     <main>
+
+        <!-- INÍCIO -->
         <section id="inicio" class="pagina">
-            <img src="https://i.ibb.co/SX3YSbHJ/20251028-203421.png" alt="Minha foto" class="foto">
+            <img
+                src="https://i.ibb.co/SX3YSbHJ/20251028-203421.png"
+                alt="Minha foto"
+                class="foto"
+            >
 
             <h1>Marlyson Tadeu Brito Azevedo</h1>
+
             <p>Desenvolvedor Front-end no Programa Trilhas</p>
 
             <div class="botoes">
@@ -34,6 +46,7 @@
             </div>
         </section>
 
+        <!-- SOBRE MIM -->
         <section id="sobre" class="pagina">
             <h1>Sobre mim</h1>
 
@@ -42,94 +55,150 @@
                 no Programa Trilhas. Tenho interesse em tecnologia,
                 programação e criação de sites. Meu objetivo é
                 desenvolver minhas habilidades e criar páginas
-                modernas, acessíveis e funcionais.Estudo no iema,onde faço curso de criação de jogos digitais,busco formação na aréa de engenharia de software.
-            </p>
-         
+                modernas, acessíveis e funcionais.
+
+                Estudo no IEMA, onde faço curso de criação de jogos
+                digitais, e busco formação na área de Engenharia
+                de Software.
             </p>
 
-            <a href="#inicio">Voltar ao início</a>
+            <a href="#inicio" class="voltar">Voltar ao início</a>
         </section>
 
+        <!-- PROJETOS -->
         <section id="projetos" class="pagina">
-    <div class="projetos">
+            <h1>Meus projetos</h1>
 
-        <article class="card">
-            <div class="imagem-projeto">Meu Portfólio</div>
-            <h3>Portfólio Pessoal</h3>
-            <p>
-                Meu primeiro projeto pessoal, desenvolvido em HTML,
-                CSS e JavaScript para apresentar minha trajetória,
-                habilidades e projetos na área de tecnologia.
-            </p>
-            <a href="https://github.com/tadeubrt-Azv/Programa-trilhas-inova"
-               target="_blank"
-               rel="noopener noreferrer">
-                Acessar projeto →
-            </a>
-        </article>
+            <div class="projetos">
 
-        <article class="card">
-            <div class="imagem-projeto">Desafio 2</div>
-            <h3>Formulário com Validação</h3>
-            <p>
-                Projeto desenvolvido em equipe durante o Programa Trilhas.
-                Atuei principalmente no desenvolvimento da validação
-                com JavaScript, além de contribuir com ajustes em HTML
-                e CSS. A experiência proporcionou prática em lógica
-                de programação, desenvolvimento web e trabalho em equipe.
-            </p>
-            <a href="https://github.com/Rafael099135/Formulario"
-               target="_blank"
-               rel="noopener noreferrer">
-                Acessar projeto →
-            </a>
-        </article>
+                <article class="card">
+                    <div class="imagem-projeto">
+                        Meu Portfólio
+                    </div>
 
-        <article class="card">
-            <div class="imagem-projeto">Projeto 3</div>
-            <h3>Novo projeto</h3>
-            <p>Em breve, mais um projeto será adicionado.</p>
-            <a href="https://github.com/tadeubrt-Azv" target="_blank">
-                Acessar projeto →
-            </a>
-        </article>
+                    <h3>Portfólio Pessoal</h3>
 
-        <article class="card">
-            <div class="imagem-projeto">Projeto 4</div>
-            <h3>Outro projeto</h3>
-            <p>Mais trabalhos do Programa Trilhas.</p>
-            <a href="https://github.com/tadeubrt-Azv" target="_blank">
-                Acessar projeto →
-            </a>
-        </article>
+                    <p>
+                        Meu primeiro projeto pessoal, desenvolvido
+                        em HTML, CSS e JavaScript para apresentar
+                        minha trajetória, habilidades e projetos
+                        na área de tecnologia.
+                    </p>
 
-    </div>
+                    <a
+                        href="https://github.com/tadeubrt-Azv/Programa-trilhas-inova"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Acessar projeto →
+                    </a>
+                </article>
 
-    <a href="#inicio">Voltar ao início</a>
-</section>
+                <article class="card">
+                    <div class="imagem-projeto">
+                        Desafio 2
+                    </div>
 
+                    <h3>Formulário com Validação</h3>
+
+                    <p>
+                        Projeto desenvolvido em equipe durante o
+                        Programa Trilhas. Atuei principalmente no
+                        desenvolvimento da validação com JavaScript,
+                        além de contribuir com ajustes em HTML e CSS.
+                        A experiência proporcionou prática em lógica
+                        de programação, desenvolvimento web e
+                        trabalho em equipe.
+                    </p>
+
+                    <a
+                        href="https://github.com/Rafael099135/Formulario"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Acessar projeto →
+                    </a>
+                </article>
+
+                <article class="card">
+                    <div class="imagem-projeto">
+                        Projeto 3
+                    </div>
+
+                    <h3>Novo projeto</h3>
+
+                    <p>
+                        Em breve, mais um projeto será adicionado.
+                    </p>
+
+                    <a
+                        href="https://github.com/tadeubrt-Azv"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Acessar projeto →
+                    </a>
+                </article>
+
+                <article class="card">
+                    <div class="imagem-projeto">
+                        Projeto 4
+                    </div>
+
+                    <h3>Outro projeto</h3>
+
+                    <p>
+                        Mais trabalhos do Programa Trilhas.
+                    </p>
+
+                    <a
+                        href="https://github.com/tadeubrt-Azv"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Acessar projeto →
+                    </a>
+                </article>
+
+            </div>
+
+            <a href="#inicio" class="voltar">Voltar ao início</a>
+        </section>
+
+        <!-- CERTIFICADOS -->
         <section id="certificados" class="pagina">
             <h1>Meus certificados</h1>
 
             <p>
                 Aqui estão meus certificados de cursos
                 e atividades de aprendizagem.
-</p>
+            </p>
 
-            <a href="https://drive.google.com/drive/folders/1vlnr0y4zv4Homl_84FiHJrvjbpV8Gqhe"
-               target="_blank">
+            <a
+                href="https://drive.google.com/drive/folders/1vlnr0y4zv4Homl_84FiHJrvjbpV8Gqhe"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
                 Acessar meus certificados →
             </a>
 
             <br><br>
-            <a href="#inicio">Voltar ao início</a>
+
+            <a href="#inicio" class="voltar">
+                Voltar ao início
+            </a>
         </section>
+
     </main>
 
     <footer>
-        <p>Desenvolvido por Marlyson Tadeu Brito Azevedo | Programa Trilhas</p>
+        <p>
+            Desenvolvido por Marlyson Tadeu Brito Azevedo |
+            Programa Trilhas
+        </p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
