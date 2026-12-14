@@ -218,10 +218,15 @@ footer {
     .projetos {
         grid-template-columns: 1fr;
     }
-  body {
-  background-image: url("https://i.ibb.co/vxSKmJ2V/kakashi-fundo-2.png") !important;
-  background-size: cover !important;
-  background-position: center top !important;
-  background-repeat: no-repeat !important;
-  background-attachment: fixed !important;
+}
+
+/* Fundo personalizado */
+body {
+    background-image: url("https://i.ibb.co/vxSKmJ2V/kakashi-fundo-2.png");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
   }
