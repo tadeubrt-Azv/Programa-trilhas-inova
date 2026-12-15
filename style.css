@@ -201,9 +201,23 @@ p {
     text-decoration: underline;
 }
 
-.voltar {
-    display: inline-block;
-    margin-top: 20px;
+   .voltar { 
+   display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background: #2878d0;
+    color: #ffffff;
+    border: 1px solid #91b9ed;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar:hover {
+    background: #91b9ed;
+    color: #15171d;
+    transform: translateY(-2px);
 }
 
 /* RODAPÉ */
