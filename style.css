@@ -168,7 +168,7 @@ p {
 
 .imagem-projeto {
     width: 100%;
-    height: 250px;
+    height: 400px;
     display: block;
     object-fit: cover;
     border-radius: 7px;
