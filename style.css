@@ -271,21 +271,9 @@ footer {
     body {
         background-attachment: scroll;
     }
-.github-link {
+.github-icone {
+    width: 25px !important;
+    height: 25px !important;
     display: inline-block;
-    margin: 15px;
-}
-.github-link {
-    display: inline-block;
-}
-
-.github-link img {
-    width: 20px !important;
-    height: 20px !important;
-    max-width: 20px;
-    object-fit: contain;
     filter: invert(1);
-}
-.github-link:hover img {
-    transform: scale(1.15);
 }
