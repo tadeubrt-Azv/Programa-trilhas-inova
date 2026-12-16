@@ -193,7 +193,8 @@ p {
     color: #ffffff;
 }
 
-.card a {
+.card a,
+.acessar-certificados {
     display: inline-block;
     text-decoration: none;
     font-weight: bold;
